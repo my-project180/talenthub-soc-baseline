@@ -149,3 +149,74 @@ Total requests: 2466
       2 2026-12-03 cpatel
 -- service account logons
 3
+
+=== EXTRA QUERIES (brief requirements) ===
+-- web: top client IPs
+     54 198.51.100.200
+     51 198.51.100.117
+     49 198.51.100.136
+     49 198.51.100.114
+     48 192.0.2.78
+-- web: status class per hour (hour, 2xx 3xx 4xx 5xx)
+00 22 3 4 0
+01 10 2 8 1
+02 17 3 4 0
+03 17 2 1 0
+04 18 3 1 1
+05 28 5 4 2
+06 39 7 5 1
+07 87 16 14 1
+08 126 23 14 6
+09 136 33 16 0
+10 107 32 15 4
+11 126 28 25 5
+12 107 25 22 5
+13 122 25 19 1
+14 142 29 16 2
+15 139 23 18 4
+16 133 37 15 3
+17 95 22 11 5
+18 81 13 12 0
+19 71 18 10 2
+20 68 19 9 1
+21 40 8 4 3
+22 31 3 5 0
+23 20 1 5 0
+-- web: 403 per hour
+      4 20
+      2 23
+      2 15
+      2 12
+      2 11
+-- auth: accepted logins outside 07:00-17:59
+0
+-- suspicious: invalid-user failures from top scanner on its worst day
+Dec  1 00:09:23 th-bastion01 sshd[3115]: Failed password for invalid user postgres from 203.0.113.9 port 56397 ssh2
+Dec  1 08:25:52 th-bastion01 sshd[2982]: Failed password for invalid user root from 203.0.113.9 port 33003 ssh2
+Dec  1 08:27:44 th-bastion01 sshd[3231]: Failed password for invalid user ubuntu from 203.0.113.9 port 48502 ssh2
+Dec  1 09:42:32 th-bastion01 sshd[3137]: Failed password for invalid user ubuntu from 203.0.113.9 port 59569 ssh2
+Dec  1 11:12:35 th-bastion01 sshd[3026]: Failed password for invalid user oracle from 203.0.113.9 port 32077 ssh2
+Dec  1 19:23:13 th-bastion01 sshd[3052]: Failed password for invalid user user from 203.0.113.9 port 58648 ssh2
+Dec  1 21:16:25 th-bastion01 sshd[2984]: Failed password for invalid user ubuntu from 203.0.113.9 port 40108 ssh2
+-- suspicious: 403s from top scanner
+203.0.113.9 - - [01/Dec/2026:00:26:27 +0000] "GET /admin/login HTTP/1.1" 403 244 "-" "curl/8.4.0"
+203.0.113.9 - - [01/Dec/2026:05:53:38 +0000] "GET /admin/login HTTP/1.1" 403 529 "-" "curl/8.4.0"
+203.0.113.9 - - [01/Dec/2026:11:29:35 +0000] "GET /admin HTTP/1.1" 403 414 "-" "curl/8.4.0"
+203.0.113.9 - - [01/Dec/2026:13:59:53 +0000] "GET /.env HTTP/1.1" 403 317 "-" "curl/8.4.0"
+203.0.113.9 - - [01/Dec/2026:14:15:24 +0000] "GET /.env HTTP/1.1" 403 477 "-" "curl/8.4.0"
+203.0.113.9 - - [01/Dec/2026:19:04:02 +0000] "GET /.env HTTP/1.1" 403 367 "-" "curl/8.4.0"
+203.0.113.9 - - [01/Dec/2026:21:01:53 +0000] "GET /.git/config HTTP/1.1" 403 294 "-" "curl/8.4.0"
+203.0.113.9 - - [02/Dec/2026:02:45:28 +0000] "GET /admin/login HTTP/1.1" 403 179 "-" "curl/8.4.0"
+203.0.113.9 - - [02/Dec/2026:12:58:09 +0000] "GET /admin HTTP/1.1" 403 498 "-" "curl/8.4.0"
+203.0.113.9 - - [02/Dec/2026:20:04:04 +0000] "GET /.git/config HTTP/1.1" 403 459 "-" "curl/8.4.0"
+203.0.113.9 - - [02/Dec/2026:20:20:55 +0000] "GET /.git/config HTTP/1.1" 403 163 "-" "curl/8.4.0"
+203.0.113.9 - - [02/Dec/2026:22:53:35 +0000] "GET /admin/login HTTP/1.1" 403 546 "-" "curl/8.4.0"
+203.0.113.9 - - [03/Dec/2026:06:30:54 +0000] "GET /admin HTTP/1.1" 403 487 "-" "curl/8.4.0"
+203.0.113.9 - - [03/Dec/2026:12:18:49 +0000] "GET /admin HTTP/1.1" 403 350 "-" "curl/8.4.0"
+203.0.113.9 - - [03/Dec/2026:18:11:18 +0000] "GET /admin/login HTTP/1.1" 403 481 "-" "curl/8.4.0"
+203.0.113.9 - - [03/Dec/2026:23:07:45 +0000] "GET /admin/login HTTP/1.1" 403 583 "-" "curl/8.4.0"
+203.0.113.9 - - [03/Dec/2026:23:33:56 +0000] "GET /.env HTTP/1.1" 403 193 "-" "curl/8.4.0"
+-- suspicious: repeated windows 4625 for one account
+      2 cpatel
+100048,2026-12-03T16:30:05Z,4625,Audit Failure,Security,TH-WS-014,cpatel,LogonType=2,Failed logon: bad password
+100047,2026-12-03T16:31:19Z,4625,Audit Failure,Security,TH-WS-014,cpatel,LogonType=2,Failed logon: bad password
