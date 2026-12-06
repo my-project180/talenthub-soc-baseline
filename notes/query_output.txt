@@ -1,0 +1,151 @@
+=== AUTH.LOG ===
+-- event counts
+Accepted:        128
+Failed (all):    42
+Failed (invalid user): 29
+Failed (valid user):   13
+-- accepted logins per day
+     41 Dec 1
+     45 Dec 2
+     42 Dec 3
+-- accepted by auth method
+     24 password
+    104 publickey
+-- accepted logins by hour (top)
+     18 07
+     18 08
+     21 09
+     10 10
+      8 11
+      9 13
+     19 14
+      9 15
+      9 16
+      7 17
+-- accepted source: internal 10.x vs VPN 192.0.2.x
+internal 99
+vpn 29
+-- accepted per user
+     26 cpatel
+     25 dlee
+     24 bjones
+     20 asmith
+     17 fkhan
+     16 emorgan
+-- failed sources (top)
+     12 203.0.113.9
+      9 198.51.100.77
+      8 198.51.100.23
+      4 10.10.6.40
+      3 10.10.6.12
+      3 10.10.5.21
+      2 10.10.7.8
+      1 10.10.5.34
+-- invalid usernames tried
+      7 root
+      5 ubuntu
+      5 admin
+      4 test
+      3 user
+      3 postgres
+      2 oracle
+-- max failures from one IP in one day
+7 Dec 1 203.0.113.9
+5 Dec 2 198.51.100.77
+4 Dec 1 198.51.100.77
+
+=== ACCESS.LOG ===
+Total requests: 2466
+-- requests per day
+    890 01/Dec/2026
+    844 02/Dec/2026
+    732 03/Dec/2026
+-- status class mix
+   1782 2xx
+    380 3xx
+    257 4xx
+     47 5xx
+-- status codes
+   1782 200
+    287 304
+    228 404
+     93 302
+     47 500
+     29 403
+-- requests by hour
+     29 00
+     21 01
+     24 02
+     20 03
+     23 04
+     39 05
+     52 06
+    118 07
+    169 08
+    185 09
+    158 10
+    184 11
+    159 12
+    167 13
+    189 14
+    184 15
+    188 16
+    133 17
+    106 18
+    101 19
+     97 20
+     55 21
+     39 22
+     26 23
+-- methods
+   2373 GET
+     93 POST
+-- top 404 paths
+     49 /favicon.ico
+     43 /apple-touch-icon.png
+     42 /robots.txt
+     41 /old-careers
+     39 /jobs/9999
+      7 /wp-login.php
+      7 /phpmyadmin/
+-- top 403 paths
+     10 /admin/login
+      7 /.env
+      6 /admin
+      6 /.git/config
+-- sources of 403s
+     17 203.0.113.9
+      6 198.51.100.77
+      6 198.51.100.23
+-- curl user-agent hits (non-browser)
+43
+-- 5xx count
+47
+
+=== WINDOWS_EVENTS.CSV ===
+-- event id counts
+     21 4624
+     18 4634
+      4 4625
+      3 7036
+      3 6013
+      1 19
+-- 4624 by account
+      3 svc_backup
+      3 fkhan
+      3 emorgan
+      3 dlee
+      3 cpatel
+      3 bjones
+      3 asmith
+-- 4624 by hour (UTC)
+      3 02
+      6 07
+      5 08
+      7 09
+-- 4625 failures per day/account
+      1 2026-12-01 dlee
+      1 2026-12-02 fkhan
+      2 2026-12-03 cpatel
+-- service account logons
+3
