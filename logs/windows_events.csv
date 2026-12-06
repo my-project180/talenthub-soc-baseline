@@ -1,0 +1,51 @@
+RecordId,TimeCreated,EventId,Level,Channel,Computer,Account,Detail,Message
+100013,2026-12-01T02:00:04Z,4624,Information,Security,TH-WS-014,svc_backup,LogonType=5,Successful logon (service)
+100015,2026-12-01T03:09:00Z,7036,Information,System,TH-WS-014,SYSTEM,Service Control Manager,Windows Update service entered running state
+100016,2026-12-01T04:44:00Z,6013,Information,System,TH-WS-014,SYSTEM,EventLog,System uptime reported
+100003,2026-12-01T07:04:31Z,4624,Information,Security,TH-WS-014,asmith,LogonType=2,Successful logon
+100005,2026-12-01T07:50:33Z,4624,Information,Security,TH-WS-014,dlee,LogonType=2,Successful logon
+100011,2026-12-01T08:24:56Z,4624,Information,Security,TH-WS-014,emorgan,LogonType=2,Successful logon
+100009,2026-12-01T09:07:00Z,4624,Information,Security,TH-WS-014,bjones,LogonType=2,Successful logon
+100001,2026-12-01T09:27:07Z,4624,Information,Security,TH-WS-014,cpatel,LogonType=2,Successful logon
+100007,2026-12-01T09:38:00Z,4624,Information,Security,TH-WS-014,fkhan,LogonType=2,Successful logon
+100014,2026-12-01T15:49:40Z,4625,Audit Failure,Security,TH-WS-014,dlee,LogonType=2,Failed logon: bad password
+100004,2026-12-01T16:04:31Z,4634,Information,Security,TH-WS-014,asmith,LogonType=2,Account logoff
+100006,2026-12-01T16:50:33Z,4634,Information,Security,TH-WS-014,dlee,LogonType=2,Account logoff
+100010,2026-12-01T17:07:00Z,4634,Information,Security,TH-WS-014,bjones,LogonType=2,Account logoff
+100012,2026-12-01T17:24:56Z,4634,Information,Security,TH-WS-014,emorgan,LogonType=2,Account logoff
+100002,2026-12-01T18:27:07Z,4634,Information,Security,TH-WS-014,cpatel,LogonType=2,Account logoff
+100008,2026-12-01T18:38:00Z,4634,Information,Security,TH-WS-014,fkhan,LogonType=2,Account logoff
+100029,2026-12-02T02:00:02Z,4624,Information,Security,TH-WS-014,svc_backup,LogonType=5,Successful logon (service)
+100033,2026-12-02T03:15:00Z,19,Information,System,TH-WS-014,SYSTEM,WindowsUpdateClient,Installation Successful: KB5000000
+100031,2026-12-02T04:30:00Z,7036,Information,System,TH-WS-014,SYSTEM,Service Control Manager,Windows Update service entered running state
+100032,2026-12-02T04:49:00Z,6013,Information,System,TH-WS-014,SYSTEM,EventLog,System uptime reported
+100025,2026-12-02T07:43:38Z,4624,Information,Security,TH-WS-014,emorgan,LogonType=2,Successful logon
+100027,2026-12-02T07:57:08Z,4624,Information,Security,TH-WS-014,asmith,LogonType=2,Successful logon
+100030,2026-12-02T08:04:58Z,4625,Audit Failure,Security,TH-WS-014,fkhan,LogonType=2,Failed logon: bad password
+100019,2026-12-02T08:06:40Z,4624,Information,Security,TH-WS-014,cpatel,LogonType=2,Successful logon
+100017,2026-12-02T08:45:23Z,4624,Information,Security,TH-WS-014,fkhan,LogonType=2,Successful logon
+100023,2026-12-02T08:48:37Z,4624,Information,Security,TH-WS-014,bjones,LogonType=2,Successful logon
+100021,2026-12-02T09:39:14Z,4624,Information,Security,TH-WS-014,dlee,LogonType=2,Successful logon
+100026,2026-12-02T15:43:38Z,4634,Information,Security,TH-WS-014,emorgan,LogonType=2,Account logoff
+100028,2026-12-02T16:57:08Z,4634,Information,Security,TH-WS-014,asmith,LogonType=2,Account logoff
+100020,2026-12-02T17:06:40Z,4634,Information,Security,TH-WS-014,cpatel,LogonType=2,Account logoff
+100022,2026-12-02T17:39:14Z,4634,Information,Security,TH-WS-014,dlee,LogonType=2,Account logoff
+100018,2026-12-02T17:45:23Z,4634,Information,Security,TH-WS-014,fkhan,LogonType=2,Account logoff
+100024,2026-12-02T17:48:37Z,4634,Information,Security,TH-WS-014,bjones,LogonType=2,Account logoff
+100046,2026-12-03T02:00:09Z,4624,Information,Security,TH-WS-014,svc_backup,LogonType=5,Successful logon (service)
+100049,2026-12-03T04:24:00Z,7036,Information,System,TH-WS-014,SYSTEM,Service Control Manager,Windows Update service entered running state
+100050,2026-12-03T05:06:00Z,6013,Information,System,TH-WS-014,SYSTEM,EventLog,System uptime reported
+100038,2026-12-03T07:08:09Z,4624,Information,Security,TH-WS-014,fkhan,LogonType=2,Successful logon
+100034,2026-12-03T07:36:51Z,4624,Information,Security,TH-WS-014,bjones,LogonType=2,Successful logon
+100040,2026-12-03T08:41:31Z,4624,Information,Security,TH-WS-014,asmith,LogonType=2,Successful logon
+100036,2026-12-03T09:26:35Z,4624,Information,Security,TH-WS-014,emorgan,LogonType=2,Successful logon
+100044,2026-12-03T09:33:31Z,4624,Information,Security,TH-WS-014,cpatel,LogonType=2,Successful logon
+100042,2026-12-03T09:38:56Z,4624,Information,Security,TH-WS-014,dlee,LogonType=2,Successful logon
+100039,2026-12-03T15:08:09Z,4634,Information,Security,TH-WS-014,fkhan,LogonType=2,Account logoff
+100048,2026-12-03T16:30:05Z,4625,Audit Failure,Security,TH-WS-014,cpatel,LogonType=2,Failed logon: bad password
+100047,2026-12-03T16:31:19Z,4625,Audit Failure,Security,TH-WS-014,cpatel,LogonType=2,Failed logon: bad password
+100035,2026-12-03T16:36:51Z,4634,Information,Security,TH-WS-014,bjones,LogonType=2,Account logoff
+100037,2026-12-03T17:26:35Z,4634,Information,Security,TH-WS-014,emorgan,LogonType=2,Account logoff
+100045,2026-12-03T17:33:31Z,4634,Information,Security,TH-WS-014,cpatel,LogonType=2,Account logoff
+100041,2026-12-03T17:41:31Z,4634,Information,Security,TH-WS-014,asmith,LogonType=2,Account logoff
+100043,2026-12-03T18:38:56Z,4634,Information,Security,TH-WS-014,dlee,LogonType=2,Account logoff

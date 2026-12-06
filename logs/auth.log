@@ -1,0 +1,331 @@
+Dec  1 00:09:22 th-bastion01 sshd[3115]: Invalid user postgres from 203.0.113.9 port 42030
+Dec  1 00:09:23 th-bastion01 sshd[3115]: Failed password for invalid user postgres from 203.0.113.9 port 56397 ssh2
+Dec  1 00:38:14 th-bastion01 sshd[2976]: Invalid user root from 198.51.100.77 port 55435
+Dec  1 00:38:15 th-bastion01 sshd[2976]: Failed password for invalid user root from 198.51.100.77 port 63651 ssh2
+Dec  1 06:26:15 th-bastion01 sshd[3172]: Invalid user root from 198.51.100.23 port 47187
+Dec  1 06:26:16 th-bastion01 sshd[3172]: Failed password for invalid user root from 198.51.100.23 port 50549 ssh2
+Dec  1 07:00:59 th-bastion01 sshd[2525]: Accepted publickey for fkhan from 192.0.2.25 port 43770 ssh2
+Dec  1 07:28:04 th-bastion01 sshd[2877]: Accepted publickey for emorgan from 10.10.7.8 port 46806 ssh2
+Dec  1 07:45:40 th-bastion01 sshd[2457]: Accepted publickey for dlee from 10.10.6.40 port 40821 ssh2
+Dec  1 07:46:58 th-bastion01 sshd[2777]: Accepted publickey for bjones from 10.10.7.8 port 49530 ssh2
+Dec  1 07:59:08 th-bastion01 sshd[2852]: Accepted publickey for dlee from 10.10.6.40 port 59705 ssh2
+Dec  1 08:10:35 th-bastion01 sshd[2516]: Accepted publickey for fkhan from 192.0.2.46 port 41929 ssh2
+Dec  1 08:25:51 th-bastion01 sshd[2982]: Invalid user root from 203.0.113.9 port 33631
+Dec  1 08:25:52 th-bastion01 sshd[2982]: Failed password for invalid user root from 203.0.113.9 port 33003 ssh2
+Dec  1 08:27:43 th-bastion01 sshd[3231]: Invalid user ubuntu from 203.0.113.9 port 59864
+Dec  1 08:27:44 th-bastion01 sshd[3231]: Failed password for invalid user ubuntu from 203.0.113.9 port 48502 ssh2
+Dec  1 08:50:54 th-bastion01 sshd[2082]: Accepted publickey for cpatel from 10.10.7.8 port 46585 ssh2
+Dec  1 09:16:04 th-bastion01 sshd[2187]: Accepted publickey for fkhan from 10.10.5.21 port 42569 ssh2
+Dec  1 09:19:03 th-bastion01 sshd[2399]: Accepted publickey for dlee from 10.10.5.34 port 49069 ssh2
+Dec  1 09:25:44 th-bastion01 sshd[2032]: Accepted publickey for bjones from 10.10.6.12 port 53065 ssh2
+Dec  1 09:26:20 th-bastion01 sshd[2815]: Accepted publickey for cpatel from 10.10.7.8 port 49027 ssh2
+Dec  1 09:30:16 th-bastion01 sshd[2709]: Accepted publickey for bjones from 10.10.5.34 port 45344 ssh2
+Dec  1 09:41:09 th-bastion01 sshd[2951]: Failed password for emorgan from 10.10.6.40 port 54217 ssh2
+Dec  1 09:42:31 th-bastion01 sshd[3137]: Invalid user ubuntu from 203.0.113.9 port 46774
+Dec  1 09:42:32 th-bastion01 sshd[3137]: Failed password for invalid user ubuntu from 203.0.113.9 port 59569 ssh2
+Dec  1 09:50:22 th-bastion01 sshd[2742]: Accepted publickey for asmith from 10.10.5.21 port 57206 ssh2
+Dec  1 09:56:03 th-bastion01 sshd[2226]: Accepted publickey for emorgan from 10.10.6.12 port 41404 ssh2
+Dec  1 09:56:38 th-bastion01 sshd[2598]: Accepted publickey for asmith from 192.0.2.42 port 53930 ssh2
+Dec  1 10:02:09 th-bastion01 sshd[2660]: Accepted publickey for bjones from 10.10.7.8 port 46597 ssh2
+Dec  1 10:33:00 th-bastion01 sudo: cpatel : TTY=pts/0 ; PWD=/home/cpatel ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec  1 10:33:16 th-bastion01 sshd[2709]: pam_unix(sshd:session): session closed for user bjones
+Dec  1 10:37:37 th-bastion01 sshd[2624]: Accepted password for cpatel from 192.0.2.23 port 40893 ssh2
+Dec  1 11:02:03 th-bastion01 sshd[2399]: pam_unix(sshd:session): session closed for user dlee
+Dec  1 11:05:12 th-bastion01 sshd[2756]: Accepted password for bjones from 10.10.6.12 port 57377 ssh2
+Dec  1 11:12:34 th-bastion01 sshd[3026]: Invalid user oracle from 203.0.113.9 port 41734
+Dec  1 11:12:35 th-bastion01 sshd[3026]: Failed password for invalid user oracle from 203.0.113.9 port 32077 ssh2
+Dec  1 11:17:59 th-bastion01 sshd[2525]: pam_unix(sshd:session): session closed for user fkhan
+Dec  1 11:35:40 th-bastion01 sshd[2457]: pam_unix(sshd:session): session closed for user dlee
+Dec  1 11:40:00 th-bastion01 sudo: bjones : TTY=pts/0 ; PWD=/home/bjones ; USER=root ; COMMAND=/usr/bin/journalctl -u sshd
+Dec  1 11:59:03 th-bastion01 sshd[2226]: pam_unix(sshd:session): session closed for user emorgan
+Dec  1 12:02:37 th-bastion01 sshd[2624]: pam_unix(sshd:session): session closed for user cpatel
+Dec  1 12:11:04 th-bastion01 sshd[2877]: pam_unix(sshd:session): session closed for user emorgan
+Dec  1 12:19:00 th-bastion01 sudo: cpatel : TTY=pts/0 ; PWD=/home/cpatel ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec  1 12:31:35 th-bastion01 sshd[2516]: pam_unix(sshd:session): session closed for user fkhan
+Dec  1 13:21:04 th-bastion01 sshd[2699]: Accepted password for cpatel from 10.10.5.34 port 48805 ssh2
+Dec  1 13:22:20 th-bastion01 sshd[2815]: pam_unix(sshd:session): session closed for user cpatel
+Dec  1 13:26:09 th-bastion01 sshd[2660]: pam_unix(sshd:session): session closed for user bjones
+Dec  1 13:41:08 th-bastion01 sshd[2852]: pam_unix(sshd:session): session closed for user dlee
+Dec  1 13:43:00 th-bastion01 sudo: bjones : TTY=pts/0 ; PWD=/home/bjones ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  1 13:45:47 th-bastion01 sshd[2176]: Accepted publickey for emorgan from 10.10.5.21 port 51554 ssh2
+Dec  1 13:47:58 th-bastion01 sshd[2108]: Accepted publickey for emorgan from 10.10.7.8 port 47497 ssh2
+Dec  1 14:11:04 th-bastion01 sshd[2912]: Failed password for cpatel from 10.10.6.12 port 48246 ssh2
+Dec  1 14:20:49 th-bastion01 sshd[2313]: Accepted password for dlee from 192.0.2.24 port 59009 ssh2
+Dec  1 14:29:30 th-bastion01 sshd[2521]: Accepted publickey for fkhan from 10.10.5.21 port 44461 ssh2
+Dec  1 14:29:54 th-bastion01 sshd[2082]: pam_unix(sshd:session): session closed for user cpatel
+Dec  1 14:34:48 th-bastion01 sshd[2617]: Accepted publickey for cpatel from 10.10.6.12 port 56075 ssh2
+Dec  1 14:35:58 th-bastion01 sshd[2552]: Accepted publickey for cpatel from 10.10.5.21 port 52175 ssh2
+Dec  1 14:36:22 th-bastion01 sshd[2742]: pam_unix(sshd:session): session closed for user asmith
+Dec  1 14:44:42 th-bastion01 sshd[2052]: Accepted publickey for cpatel from 192.0.2.35 port 51572 ssh2
+Dec  1 14:52:38 th-bastion01 sshd[2376]: Accepted publickey for dlee from 192.0.2.12 port 46407 ssh2
+Dec  1 15:03:05 th-bastion01 sshd[2580]: Accepted publickey for asmith from 192.0.2.33 port 53015 ssh2
+Dec  1 15:04:04 th-bastion01 sshd[2699]: pam_unix(sshd:session): session closed for user cpatel
+Dec  1 15:09:04 th-bastion01 sshd[2187]: pam_unix(sshd:session): session closed for user fkhan
+Dec  1 15:24:48 th-bastion01 sshd[3081]: Invalid user admin from 198.51.100.77 port 34717
+Dec  1 15:24:49 th-bastion01 sshd[3081]: Failed password for invalid user admin from 198.51.100.77 port 45308 ssh2
+Dec  1 15:27:35 th-bastion01 sshd[2291]: Accepted publickey for cpatel from 10.10.6.12 port 53681 ssh2
+Dec  1 15:33:39 th-bastion01 sshd[2633]: Accepted publickey for dlee from 10.10.5.34 port 59171 ssh2
+Dec  1 15:37:46 th-bastion01 sshd[2025]: Accepted publickey for bjones from 10.10.6.12 port 51791 ssh2
+Dec  1 15:49:02 th-bastion01 sshd[2086]: Accepted publickey for asmith from 10.10.7.8 port 46449 ssh2
+Dec  1 15:52:17 th-bastion01 sshd[2343]: Accepted publickey for fkhan from 10.10.5.21 port 51222 ssh2
+Dec  1 15:57:37 th-bastion01 sshd[3191]: Invalid user postgres from 198.51.100.23 port 44584
+Dec  1 15:57:38 th-bastion01 sshd[3191]: Failed password for invalid user postgres from 198.51.100.23 port 64407 ssh2
+Dec  1 16:06:50 th-bastion01 sshd[2477]: Accepted publickey for bjones from 10.10.5.21 port 46348 ssh2
+Dec  1 16:09:32 th-bastion01 sshd[2435]: Accepted publickey for emorgan from 10.10.5.21 port 40519 ssh2
+Dec  1 16:11:00 th-bastion01 sudo: bjones : TTY=pts/0 ; PWD=/home/bjones ; USER=root ; COMMAND=/usr/bin/journalctl -u sshd
+Dec  1 16:19:54 th-bastion01 sshd[2142]: Accepted publickey for bjones from 10.10.5.34 port 46061 ssh2
+Dec  1 16:29:22 th-bastion01 sshd[2265]: Accepted publickey for dlee from 10.10.6.12 port 47004 ssh2
+Dec  1 16:34:05 th-bastion01 sshd[2580]: pam_unix(sshd:session): session closed for user asmith
+Dec  1 16:34:38 th-bastion01 sshd[2376]: pam_unix(sshd:session): session closed for user dlee
+Dec  1 16:40:02 th-bastion01 sshd[2980]: Invalid user root from 198.51.100.23 port 45362
+Dec  1 16:40:03 th-bastion01 sshd[2980]: Failed password for invalid user root from 198.51.100.23 port 40042 ssh2
+Dec  1 16:46:39 th-bastion01 sshd[2437]: Accepted publickey for dlee from 192.0.2.57 port 46317 ssh2
+Dec  1 16:54:11 th-bastion01 sshd[2586]: Accepted password for bjones from 10.10.5.34 port 57137 ssh2
+Dec  1 17:11:08 th-bastion01 sshd[2928]: Failed password for cpatel from 10.10.6.40 port 56764 ssh2
+Dec  1 17:17:45 th-bastion01 sshd[2919]: Failed password for emorgan from 10.10.6.12 port 43290 ssh2
+Dec  1 17:22:55 th-bastion01 sshd[3214]: Invalid user root from 198.51.100.77 port 33236
+Dec  1 17:22:56 th-bastion01 sshd[3214]: Failed password for invalid user root from 198.51.100.77 port 30879 ssh2
+Dec  1 17:28:45 th-bastion01 sshd[2903]: Failed password for emorgan from 10.10.5.34 port 52404 ssh2
+Dec  1 17:30:39 th-bastion01 sshd[2293]: Accepted publickey for fkhan from 10.10.5.21 port 46295 ssh2
+Dec  1 17:33:25 th-bastion01 sshd[2627]: Accepted publickey for asmith from 192.0.2.10 port 54222 ssh2
+Dec  1 17:35:00 th-bastion01 sudo: cpatel : TTY=pts/0 ; PWD=/home/cpatel ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec  1 17:35:48 th-bastion01 sshd[2617]: pam_unix(sshd:session): session closed for user cpatel
+Dec  1 17:35:58 th-bastion01 sshd[2552]: pam_unix(sshd:session): session closed for user cpatel
+Dec  1 18:06:54 th-bastion01 sshd[2142]: pam_unix(sshd:session): session closed for user bjones
+Dec  1 18:12:50 th-bastion01 sshd[2477]: pam_unix(sshd:session): session closed for user bjones
+Dec  1 18:29:49 th-bastion01 sshd[2313]: pam_unix(sshd:session): session closed for user dlee
+Dec  1 18:53:25 th-bastion01 sshd[2627]: pam_unix(sshd:session): session closed for user asmith
+Dec  1 18:59:42 th-bastion01 sshd[2052]: pam_unix(sshd:session): session closed for user cpatel
+Dec  1 19:01:02 th-bastion01 sshd[2086]: pam_unix(sshd:session): session closed for user asmith
+Dec  1 19:20:11 th-bastion01 sshd[2586]: pam_unix(sshd:session): session closed for user bjones
+Dec  1 19:20:39 th-bastion01 sshd[2633]: pam_unix(sshd:session): session closed for user dlee
+Dec  1 19:23:12 th-bastion01 sshd[3052]: Invalid user user from 203.0.113.9 port 36567
+Dec  1 19:23:13 th-bastion01 sshd[3052]: Failed password for invalid user user from 203.0.113.9 port 58648 ssh2
+Dec  1 19:23:17 th-bastion01 sshd[2343]: pam_unix(sshd:session): session closed for user fkhan
+Dec  1 19:26:47 th-bastion01 sshd[2176]: pam_unix(sshd:session): session closed for user emorgan
+Dec  1 19:27:39 th-bastion01 sshd[2437]: pam_unix(sshd:session): session closed for user dlee
+Dec  1 19:33:58 th-bastion01 sshd[2108]: pam_unix(sshd:session): session closed for user emorgan
+Dec  1 19:53:30 th-bastion01 sshd[2521]: pam_unix(sshd:session): session closed for user fkhan
+Dec  1 20:14:32 th-bastion01 sshd[2435]: pam_unix(sshd:session): session closed for user emorgan
+Dec  1 20:54:22 th-bastion01 sshd[2265]: pam_unix(sshd:session): session closed for user dlee
+Dec  1 21:16:24 th-bastion01 sshd[2984]: Invalid user ubuntu from 203.0.113.9 port 50813
+Dec  1 21:16:25 th-bastion01 sshd[2984]: Failed password for invalid user ubuntu from 203.0.113.9 port 40108 ssh2
+Dec  1 21:18:39 th-bastion01 sshd[2293]: pam_unix(sshd:session): session closed for user fkhan
+Dec  1 22:27:19 th-bastion01 sshd[3004]: Invalid user admin from 198.51.100.77 port 49888
+Dec  1 22:27:20 th-bastion01 sshd[3004]: Failed password for invalid user admin from 198.51.100.77 port 52508 ssh2
+Dec  2 00:32:11 th-bastion01 sshd[4330]: Invalid user postgres from 198.51.100.77 port 47282
+Dec  2 00:32:12 th-bastion01 sshd[4330]: Failed password for invalid user postgres from 198.51.100.77 port 60770 ssh2
+Dec  2 01:22:27 th-bastion01 sshd[4335]: Invalid user admin from 198.51.100.77 port 42264
+Dec  2 01:22:28 th-bastion01 sshd[4335]: Failed password for invalid user admin from 198.51.100.77 port 46495 ssh2
+Dec  2 03:53:39 th-bastion01 sshd[4268]: Invalid user test from 198.51.100.23 port 51568
+Dec  2 03:53:40 th-bastion01 sshd[4268]: Failed password for invalid user test from 198.51.100.23 port 57681 ssh2
+Dec  2 06:37:48 th-bastion01 sshd[4105]: Invalid user test from 203.0.113.9 port 64102
+Dec  2 06:37:49 th-bastion01 sshd[4105]: Failed password for invalid user test from 203.0.113.9 port 50495 ssh2
+Dec  2 07:22:35 th-bastion01 sshd[3302]: Accepted publickey for dlee from 10.10.5.21 port 56930 ssh2
+Dec  2 07:24:56 th-bastion01 sshd[3874]: Accepted publickey for bjones from 192.0.2.22 port 41175 ssh2
+Dec  2 07:28:21 th-bastion01 sshd[3595]: Accepted publickey for dlee from 10.10.6.40 port 42257 ssh2
+Dec  2 07:29:17 th-bastion01 sshd[3572]: Accepted publickey for dlee from 10.10.6.12 port 55520 ssh2
+Dec  2 07:53:04 th-bastion01 sshd[3731]: Accepted publickey for dlee from 10.10.5.21 port 43675 ssh2
+Dec  2 07:58:57 th-bastion01 sshd[3904]: Accepted publickey for dlee from 10.10.7.8 port 47398 ssh2
+Dec  2 08:05:09 th-bastion01 sshd[3900]: Accepted password for asmith from 10.10.6.40 port 53220 ssh2
+Dec  2 08:08:10 th-bastion01 sshd[3709]: Accepted publickey for cpatel from 192.0.2.22 port 46977 ssh2
+Dec  2 08:16:51 th-bastion01 sshd[3861]: Accepted publickey for cpatel from 10.10.5.21 port 54784 ssh2
+Dec  2 08:20:32 th-bastion01 sshd[3417]: Accepted publickey for emorgan from 10.10.6.40 port 49197 ssh2
+Dec  2 08:23:17 th-bastion01 sshd[4015]: Accepted publickey for bjones from 10.10.6.12 port 50357 ssh2
+Dec  2 08:27:16 th-bastion01 sshd[3804]: Accepted password for dlee from 10.10.5.21 port 44334 ssh2
+Dec  2 08:32:59 th-bastion01 sshd[4033]: Accepted publickey for bjones from 10.10.7.8 port 49140 ssh2
+Dec  2 08:39:13 th-bastion01 sshd[3651]: Accepted password for dlee from 192.0.2.35 port 48056 ssh2
+Dec  2 08:39:24 th-bastion01 sshd[3283]: Accepted publickey for cpatel from 10.10.7.8 port 48688 ssh2
+Dec  2 08:39:56 th-bastion01 sshd[3874]: pam_unix(sshd:session): session closed for user bjones
+Dec  2 08:56:20 th-bastion01 sshd[3534]: Accepted password for fkhan from 10.10.5.34 port 56649 ssh2
+Dec  2 09:01:47 th-bastion01 sshd[3678]: Accepted publickey for asmith from 192.0.2.37 port 58340 ssh2
+Dec  2 09:31:19 th-bastion01 sshd[3387]: Accepted publickey for fkhan from 192.0.2.26 port 58276 ssh2
+Dec  2 09:35:14 th-bastion01 sshd[3729]: Accepted publickey for bjones from 10.10.6.12 port 55594 ssh2
+Dec  2 09:37:00 th-bastion01 sudo: cpatel : TTY=pts/0 ; PWD=/home/cpatel ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec  2 09:42:16 th-bastion01 sshd[3804]: pam_unix(sshd:session): session closed for user dlee
+Dec  2 09:48:45 th-bastion01 sshd[3328]: Accepted publickey for cpatel from 10.10.5.21 port 45609 ssh2
+Dec  2 09:53:19 th-bastion01 sshd[3463]: Accepted publickey for bjones from 192.0.2.27 port 46057 ssh2
+Dec  2 09:54:21 th-bastion01 sshd[3286]: Accepted publickey for asmith from 10.10.5.21 port 43649 ssh2
+Dec  2 10:14:21 th-bastion01 sshd[3798]: Accepted publickey for fkhan from 10.10.5.21 port 48197 ssh2
+Dec  2 10:15:00 th-bastion01 sudo: cpatel : TTY=pts/0 ; PWD=/home/cpatel ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  2 10:29:03 th-bastion01 sshd[4087]: Failed password for asmith from 10.10.5.21 port 59731 ssh2
+Dec  2 10:34:21 th-bastion01 sshd[3595]: pam_unix(sshd:session): session closed for user dlee
+Dec  2 10:34:34 th-bastion01 sshd[3319]: Accepted password for cpatel from 10.10.6.40 port 54520 ssh2
+Dec  2 10:40:16 th-bastion01 sshd[3662]: Accepted publickey for emorgan from 192.0.2.44 port 48567 ssh2
+Dec  2 10:45:46 th-bastion01 sshd[4124]: Invalid user ubuntu from 203.0.113.9 port 62327
+Dec  2 10:45:47 th-bastion01 sshd[4124]: Failed password for invalid user ubuntu from 203.0.113.9 port 54524 ssh2
+Dec  2 10:54:20 th-bastion01 sshd[3492]: Accepted password for emorgan from 10.10.6.12 port 57226 ssh2
+Dec  2 11:02:14 th-bastion01 sshd[3840]: Accepted password for fkhan from 10.10.6.12 port 47989 ssh2
+Dec  2 11:14:08 th-bastion01 sshd[3509]: Accepted password for fkhan from 10.10.6.12 port 44712 ssh2
+Dec  2 11:30:14 th-bastion01 sshd[3729]: pam_unix(sshd:session): session closed for user bjones
+Dec  2 11:36:34 th-bastion01 sshd[3319]: pam_unix(sshd:session): session closed for user cpatel
+Dec  2 11:37:09 th-bastion01 sshd[3900]: pam_unix(sshd:session): session closed for user asmith
+Dec  2 11:39:57 th-bastion01 sshd[3904]: pam_unix(sshd:session): session closed for user dlee
+Dec  2 11:46:59 th-bastion01 sshd[4033]: pam_unix(sshd:session): session closed for user bjones
+Dec  2 11:51:21 th-bastion01 sshd[3981]: Accepted publickey for emorgan from 10.10.5.21 port 54695 ssh2
+Dec  2 11:56:51 th-bastion01 sshd[3861]: pam_unix(sshd:session): session closed for user cpatel
+Dec  2 11:59:27 th-bastion01 sshd[4006]: Accepted password for fkhan from 10.10.6.12 port 47816 ssh2
+Dec  2 12:02:17 th-bastion01 sshd[3572]: pam_unix(sshd:session): session closed for user dlee
+Dec  2 12:03:00 th-bastion01 sudo: asmith : TTY=pts/0 ; PWD=/home/asmith ; USER=root ; COMMAND=/usr/bin/journalctl -u sshd
+Dec  2 12:06:21 th-bastion01 sshd[3286]: pam_unix(sshd:session): session closed for user asmith
+Dec  2 12:11:45 th-bastion01 sshd[3328]: pam_unix(sshd:session): session closed for user cpatel
+Dec  2 12:13:00 th-bastion01 sudo: cpatel : TTY=pts/0 ; PWD=/home/cpatel ; USER=root ; COMMAND=/usr/bin/journalctl -u sshd
+Dec  2 12:15:10 th-bastion01 sshd[3709]: pam_unix(sshd:session): session closed for user cpatel
+Dec  2 12:15:47 th-bastion01 sshd[3678]: pam_unix(sshd:session): session closed for user asmith
+Dec  2 12:30:13 th-bastion01 sshd[3651]: pam_unix(sshd:session): session closed for user dlee
+Dec  2 12:30:35 th-bastion01 sshd[3302]: pam_unix(sshd:session): session closed for user dlee
+Dec  2 12:33:21 th-bastion01 sshd[3798]: pam_unix(sshd:session): session closed for user fkhan
+Dec  2 12:50:16 th-bastion01 sshd[4163]: Invalid user root from 198.51.100.77 port 47652
+Dec  2 12:50:17 th-bastion01 sshd[4015]: pam_unix(sshd:session): session closed for user bjones
+Dec  2 12:50:17 th-bastion01 sshd[4163]: Failed password for invalid user root from 198.51.100.77 port 52803 ssh2
+Dec  2 13:08:19 th-bastion01 sshd[3463]: pam_unix(sshd:session): session closed for user bjones
+Dec  2 13:08:20 th-bastion01 sshd[3534]: pam_unix(sshd:session): session closed for user fkhan
+Dec  2 13:21:32 th-bastion01 sshd[3622]: Accepted password for cpatel from 10.10.6.40 port 43565 ssh2
+Dec  2 13:28:32 th-bastion01 sshd[3417]: pam_unix(sshd:session): session closed for user emorgan
+Dec  2 13:37:24 th-bastion01 sshd[3283]: pam_unix(sshd:session): session closed for user cpatel
+Dec  2 13:39:14 th-bastion01 sshd[3942]: Accepted publickey for asmith from 192.0.2.44 port 45641 ssh2
+Dec  2 13:42:25 th-bastion01 sshd[3528]: Accepted publickey for fkhan from 10.10.6.12 port 40835 ssh2
+Dec  2 14:03:56 th-bastion01 sshd[3842]: Accepted publickey for cpatel from 10.10.6.40 port 53121 ssh2
+Dec  2 14:05:20 th-bastion01 sshd[3652]: Accepted publickey for dlee from 10.10.5.21 port 51621 ssh2
+Dec  2 14:08:20 th-bastion01 sshd[4231]: Invalid user admin from 198.51.100.23 port 34456
+Dec  2 14:08:21 th-bastion01 sshd[4231]: Failed password for invalid user admin from 198.51.100.23 port 45739 ssh2
+Dec  2 14:13:26 th-bastion01 sshd[4047]: Failed password for asmith from 10.10.6.40 port 54591 ssh2
+Dec  2 14:16:50 th-bastion01 sshd[3934]: Accepted publickey for emorgan from 10.10.5.34 port 56795 ssh2
+Dec  2 14:18:23 th-bastion01 sshd[3438]: Accepted publickey for asmith from 10.10.7.8 port 42529 ssh2
+Dec  2 14:20:12 th-bastion01 sshd[3693]: Accepted publickey for asmith from 10.10.5.34 port 43657 ssh2
+Dec  2 14:22:55 th-bastion01 sshd[3557]: Accepted publickey for bjones from 10.10.6.12 port 43619 ssh2
+Dec  2 14:26:32 th-bastion01 sshd[3622]: pam_unix(sshd:session): session closed for user cpatel
+Dec  2 14:47:19 th-bastion01 sshd[3387]: pam_unix(sshd:session): session closed for user fkhan
+Dec  2 14:50:27 th-bastion01 sshd[3289]: Accepted publickey for emorgan from 10.10.5.21 port 44548 ssh2
+Dec  2 14:53:00 th-bastion01 sudo: asmith : TTY=pts/0 ; PWD=/home/asmith ; USER=root ; COMMAND=/usr/bin/journalctl -u sshd
+Dec  2 14:55:19 th-bastion01 sshd[3267]: Accepted publickey for dlee from 10.10.7.8 port 54247 ssh2
+Dec  2 14:55:49 th-bastion01 sshd[3767]: Accepted publickey for cpatel from 10.10.6.40 port 49048 ssh2
+Dec  2 15:14:16 th-bastion01 sshd[3662]: pam_unix(sshd:session): session closed for user emorgan
+Dec  2 15:15:14 th-bastion01 sshd[3840]: pam_unix(sshd:session): session closed for user fkhan
+Dec  2 15:31:20 th-bastion01 sshd[3492]: pam_unix(sshd:session): session closed for user emorgan
+Dec  2 15:37:27 th-bastion01 sshd[4006]: pam_unix(sshd:session): session closed for user fkhan
+Dec  2 15:59:49 th-bastion01 sshd[4096]: Failed password for cpatel from 10.10.6.40 port 48849 ssh2
+Dec  2 16:08:49 th-bastion01 sshd[3767]: pam_unix(sshd:session): session closed for user cpatel
+Dec  2 16:30:14 th-bastion01 sshd[3942]: pam_unix(sshd:session): session closed for user asmith
+Dec  2 16:34:58 th-bastion01 sshd[3896]: Accepted publickey for cpatel from 10.10.6.12 port 46605 ssh2
+Dec  2 16:36:50 th-bastion01 sshd[3934]: pam_unix(sshd:session): session closed for user emorgan
+Dec  2 17:09:08 th-bastion01 sshd[3509]: pam_unix(sshd:session): session closed for user fkhan
+Dec  2 17:31:25 th-bastion01 sshd[3528]: pam_unix(sshd:session): session closed for user fkhan
+Dec  2 17:38:20 th-bastion01 sshd[3652]: pam_unix(sshd:session): session closed for user dlee
+Dec  2 17:40:17 th-bastion01 sshd[3362]: Accepted publickey for asmith from 10.10.6.12 port 54069 ssh2
+Dec  2 17:47:55 th-bastion01 sshd[3557]: pam_unix(sshd:session): session closed for user bjones
+Dec  2 17:48:56 th-bastion01 sshd[3842]: pam_unix(sshd:session): session closed for user cpatel
+Dec  2 17:58:54 th-bastion01 sshd[3549]: Accepted publickey for emorgan from 10.10.5.34 port 40679 ssh2
+Dec  2 18:24:03 th-bastion01 sshd[4195]: Invalid user user from 198.51.100.77 port 38982
+Dec  2 18:24:04 th-bastion01 sshd[4195]: Failed password for invalid user user from 198.51.100.77 port 44233 ssh2
+Dec  2 18:38:19 th-bastion01 sshd[3267]: pam_unix(sshd:session): session closed for user dlee
+Dec  2 19:02:12 th-bastion01 sshd[3693]: pam_unix(sshd:session): session closed for user asmith
+Dec  2 19:27:23 th-bastion01 sshd[3438]: pam_unix(sshd:session): session closed for user asmith
+Dec  2 20:35:17 th-bastion01 sshd[3362]: pam_unix(sshd:session): session closed for user asmith
+Dec  2 20:36:27 th-bastion01 sshd[3289]: pam_unix(sshd:session): session closed for user emorgan
+Dec  2 20:52:33 th-bastion01 sshd[4307]: Invalid user admin from 198.51.100.77 port 43552
+Dec  2 20:52:34 th-bastion01 sshd[4307]: Failed password for invalid user admin from 198.51.100.77 port 50277 ssh2
+Dec  2 21:26:58 th-bastion01 sshd[3896]: pam_unix(sshd:session): session closed for user cpatel
+Dec  3 00:53:34 th-bastion01 sshd[5330]: Invalid user ubuntu from 203.0.113.9 port 62287
+Dec  3 00:53:35 th-bastion01 sshd[5330]: Failed password for invalid user ubuntu from 203.0.113.9 port 63027 ssh2
+Dec  3 04:52:31 th-bastion01 sshd[5326]: Invalid user user from 203.0.113.9 port 45215
+Dec  3 04:52:32 th-bastion01 sshd[5326]: Failed password for invalid user user from 203.0.113.9 port 30668 ssh2
+Dec  3 06:45:12 th-bastion01 sshd[5408]: Invalid user test from 198.51.100.23 port 40953
+Dec  3 06:45:13 th-bastion01 sshd[5408]: Failed password for invalid user test from 198.51.100.23 port 63436 ssh2
+Dec  3 07:06:50 th-bastion01 sshd[4737]: Accepted publickey for cpatel from 10.10.6.40 port 50898 ssh2
+Dec  3 07:32:43 th-bastion01 sshd[4365]: Accepted publickey for dlee from 192.0.2.18 port 45881 ssh2
+Dec  3 07:34:06 th-bastion01 sshd[5002]: Accepted publickey for asmith from 10.10.6.12 port 51704 ssh2
+Dec  3 07:43:01 th-bastion01 sshd[4945]: Accepted publickey for dlee from 10.10.6.12 port 47200 ssh2
+Dec  3 07:45:15 th-bastion01 sshd[4705]: Accepted publickey for cpatel from 10.10.6.12 port 40112 ssh2
+Dec  3 07:48:23 th-bastion01 sshd[4925]: Accepted publickey for cpatel from 10.10.5.34 port 46921 ssh2
+Dec  3 07:51:16 th-bastion01 sshd[5038]: Accepted password for cpatel from 10.10.6.40 port 45933 ssh2
+Dec  3 08:01:04 th-bastion01 sshd[4591]: Accepted publickey for dlee from 10.10.5.21 port 46860 ssh2
+Dec  3 08:02:16 th-bastion01 sshd[4455]: Accepted publickey for bjones from 192.0.2.58 port 56260 ssh2
+Dec  3 08:07:55 th-bastion01 sshd[4774]: Accepted publickey for fkhan from 192.0.2.45 port 55988 ssh2
+Dec  3 08:27:20 th-bastion01 sshd[4437]: Accepted publickey for emorgan from 192.0.2.15 port 56459 ssh2
+Dec  3 08:28:32 th-bastion01 sshd[4452]: Accepted password for dlee from 10.10.6.40 port 42241 ssh2
+Dec  3 08:30:02 th-bastion01 sshd[5174]: Accepted publickey for fkhan from 10.10.5.21 port 47896 ssh2
+Dec  3 08:47:43 th-bastion01 sshd[4365]: pam_unix(sshd:session): session closed for user dlee
+Dec  3 09:00:16 th-bastion01 sshd[5038]: pam_unix(sshd:session): session closed for user cpatel
+Dec  3 09:10:16 th-bastion01 sshd[4697]: Accepted password for emorgan from 10.10.5.34 port 58388 ssh2
+Dec  3 09:12:28 th-bastion01 sshd[5116]: Accepted publickey for dlee from 10.10.5.21 port 48863 ssh2
+Dec  3 09:12:50 th-bastion01 sshd[4520]: Accepted publickey for bjones from 10.10.5.21 port 46099 ssh2
+Dec  3 09:30:16 th-bastion01 sshd[5299]: Failed password for dlee from 10.10.5.21 port 51559 ssh2
+Dec  3 09:39:00 th-bastion01 sudo: bjones : TTY=pts/0 ; PWD=/home/bjones ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec  3 09:39:24 th-bastion01 sshd[4547]: Accepted publickey for bjones from 10.10.7.8 port 53120 ssh2
+Dec  3 09:41:41 th-bastion01 sshd[4653]: Accepted password for fkhan from 192.0.2.60 port 48463 ssh2
+Dec  3 09:43:03 th-bastion01 sshd[5259]: Failed password for asmith from 10.10.6.12 port 48484 ssh2
+Dec  3 09:44:24 th-bastion01 sshd[5180]: Accepted publickey for cpatel from 10.10.5.21 port 46361 ssh2
+Dec  3 09:44:47 th-bastion01 sshd[4615]: Accepted publickey for asmith from 10.10.5.34 port 54388 ssh2
+Dec  3 10:10:13 th-bastion01 sshd[4384]: Accepted publickey for asmith from 10.10.6.40 port 57215 ssh2
+Dec  3 10:20:23 th-bastion01 sshd[4416]: Accepted publickey for asmith from 10.10.5.21 port 43277 ssh2
+Dec  3 10:33:18 th-bastion01 sshd[4900]: Accepted password for bjones from 10.10.6.40 port 49885 ssh2
+Dec  3 10:34:02 th-bastion01 sshd[5174]: pam_unix(sshd:session): session closed for user fkhan
+Dec  3 10:47:46 th-bastion01 sshd[4773]: Accepted password for cpatel from 10.10.7.8 port 47514 ssh2
+Dec  3 11:06:47 th-bastion01 sshd[4615]: pam_unix(sshd:session): session closed for user asmith
+Dec  3 11:17:35 th-bastion01 sshd[4396]: Accepted publickey for cpatel from 10.10.6.40 port 45833 ssh2
+Dec  3 11:30:20 th-bastion01 sshd[4966]: Accepted publickey for asmith from 10.10.6.12 port 55861 ssh2
+Dec  3 11:40:23 th-bastion01 sshd[4925]: pam_unix(sshd:session): session closed for user cpatel
+Dec  3 11:42:16 th-bastion01 sshd[4455]: pam_unix(sshd:session): session closed for user bjones
+Dec  3 11:44:18 th-bastion01 sshd[4900]: pam_unix(sshd:session): session closed for user bjones
+Dec  3 11:46:55 th-bastion01 sshd[4774]: pam_unix(sshd:session): session closed for user fkhan
+Dec  3 11:51:06 th-bastion01 sshd[5002]: pam_unix(sshd:session): session closed for user asmith
+Dec  3 11:51:41 th-bastion01 sshd[4653]: pam_unix(sshd:session): session closed for user fkhan
+Dec  3 11:52:04 th-bastion01 sshd[4591]: pam_unix(sshd:session): session closed for user dlee
+Dec  3 11:53:59 th-bastion01 sshd[5073]: Accepted password for dlee from 10.10.6.40 port 44165 ssh2
+Dec  3 12:05:50 th-bastion01 sshd[4520]: pam_unix(sshd:session): session closed for user bjones
+Dec  3 12:26:01 th-bastion01 sshd[4945]: pam_unix(sshd:session): session closed for user dlee
+Dec  3 12:28:32 th-bastion01 sshd[4452]: pam_unix(sshd:session): session closed for user dlee
+Dec  3 12:34:00 th-bastion01 sudo: bjones : TTY=pts/0 ; PWD=/home/bjones ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  3 12:38:46 th-bastion01 sshd[4773]: pam_unix(sshd:session): session closed for user cpatel
+Dec  3 12:46:15 th-bastion01 sshd[4705]: pam_unix(sshd:session): session closed for user cpatel
+Dec  3 12:50:13 th-bastion01 sshd[4384]: pam_unix(sshd:session): session closed for user asmith
+Dec  3 12:57:24 th-bastion01 sshd[4547]: pam_unix(sshd:session): session closed for user bjones
+Dec  3 13:01:50 th-bastion01 sshd[4737]: pam_unix(sshd:session): session closed for user cpatel
+Dec  3 13:07:20 th-bastion01 sshd[4437]: pam_unix(sshd:session): session closed for user emorgan
+Dec  3 13:09:21 th-bastion01 sshd[5214]: Accepted publickey for emorgan from 192.0.2.16 port 56738 ssh2
+Dec  3 13:25:24 th-bastion01 sshd[5180]: pam_unix(sshd:session): session closed for user cpatel
+Dec  3 13:34:39 th-bastion01 sshd[5236]: Accepted publickey for asmith from 10.10.6.40 port 42186 ssh2
+Dec  3 13:42:20 th-bastion01 sshd[4966]: pam_unix(sshd:session): session closed for user asmith
+Dec  3 13:45:28 th-bastion01 sshd[5116]: pam_unix(sshd:session): session closed for user dlee
+Dec  3 13:54:35 th-bastion01 sshd[4396]: pam_unix(sshd:session): session closed for user cpatel
+Dec  3 13:59:35 th-bastion01 sshd[4814]: Accepted publickey for cpatel from 10.10.5.21 port 57566 ssh2
+Dec  3 14:02:34 th-bastion01 sshd[4866]: Accepted publickey for bjones from 192.0.2.53 port 58353 ssh2
+Dec  3 14:04:16 th-bastion01 sshd[4697]: pam_unix(sshd:session): session closed for user emorgan
+Dec  3 14:04:58 th-bastion01 sshd[5079]: Accepted publickey for fkhan from 10.10.6.40 port 54239 ssh2
+Dec  3 14:26:00 th-bastion01 sudo: cpatel : TTY=pts/0 ; PWD=/home/cpatel ; USER=root ; COMMAND=/usr/bin/journalctl -u sshd
+Dec  3 14:39:59 th-bastion01 sshd[4483]: Accepted publickey for dlee from 10.10.5.34 port 42055 ssh2
+Dec  3 14:44:06 th-bastion01 sshd[4587]: Accepted publickey for bjones from 10.10.6.40 port 49934 ssh2
+Dec  3 14:55:00 th-bastion01 sudo: bjones : TTY=pts/0 ; PWD=/home/bjones ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec  3 15:24:02 th-bastion01 sshd[4673]: Accepted password for asmith from 10.10.6.12 port 46080 ssh2
+Dec  3 15:37:39 th-bastion01 sshd[4467]: Accepted publickey for emorgan from 192.0.2.19 port 43578 ssh2
+Dec  3 15:40:19 th-bastion01 sshd[4850]: Accepted publickey for asmith from 10.10.6.12 port 52749 ssh2
+Dec  3 16:03:27 th-bastion01 sshd[5308]: Failed password for fkhan from 10.10.5.21 port 47632 ssh2
+Dec  3 16:11:08 th-bastion01 sshd[5269]: Failed password for asmith from 10.10.7.8 port 48275 ssh2
+Dec  3 16:15:04 th-bastion01 sshd[5369]: Invalid user root from 198.51.100.23 port 40130
+Dec  3 16:15:05 th-bastion01 sshd[5369]: Failed password for invalid user root from 198.51.100.23 port 51839 ssh2
+Dec  3 16:40:00 th-bastion01 sudo: bjones : TTY=pts/0 ; PWD=/home/bjones ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  3 16:41:39 th-bastion01 sshd[5236]: pam_unix(sshd:session): session closed for user asmith
+Dec  3 16:44:15 th-bastion01 sshd[4889]: Accepted publickey for bjones from 192.0.2.52 port 42406 ssh2
+Dec  3 16:46:04 th-bastion01 sshd[5139]: Accepted password for cpatel from 10.10.6.40 port 51973 ssh2
+Dec  3 17:00:12 th-bastion01 sshd[5312]: Invalid user test from 203.0.113.9 port 38185
+Dec  3 17:00:13 th-bastion01 sshd[5312]: Failed password for invalid user test from 203.0.113.9 port 56442 ssh2
+Dec  3 17:09:58 th-bastion01 sshd[5079]: pam_unix(sshd:session): session closed for user fkhan
+Dec  3 17:33:44 th-bastion01 sshd[5148]: Accepted publickey for bjones from 10.10.5.21 port 45136 ssh2
+Dec  3 17:36:59 th-bastion01 sshd[5073]: pam_unix(sshd:session): session closed for user dlee
+Dec  3 17:37:06 th-bastion01 sshd[4587]: pam_unix(sshd:session): session closed for user bjones
+Dec  3 17:43:39 th-bastion01 sshd[4467]: pam_unix(sshd:session): session closed for user emorgan
+Dec  3 17:45:51 th-bastion01 sshd[5262]: Failed password for cpatel from 10.10.7.8 port 48659 ssh2
+Dec  3 17:48:46 th-bastion01 sshd[5111]: Accepted publickey for bjones from 192.0.2.52 port 49020 ssh2
+Dec  3 17:50:30 th-bastion01 sshd[5182]: Accepted publickey for dlee from 192.0.2.13 port 49966 ssh2
+Dec  3 17:57:21 th-bastion01 sshd[5214]: pam_unix(sshd:session): session closed for user emorgan
+Dec  3 18:46:15 th-bastion01 sshd[4889]: pam_unix(sshd:session): session closed for user bjones
+Dec  3 18:47:35 th-bastion01 sshd[4814]: pam_unix(sshd:session): session closed for user cpatel
+Dec  3 19:03:59 th-bastion01 sshd[4483]: pam_unix(sshd:session): session closed for user dlee
+Dec  3 19:14:19 th-bastion01 sshd[4850]: pam_unix(sshd:session): session closed for user asmith
+Dec  3 19:14:34 th-bastion01 sshd[4866]: pam_unix(sshd:session): session closed for user bjones
+Dec  3 20:29:02 th-bastion01 sshd[4673]: pam_unix(sshd:session): session closed for user asmith
+Dec  3 21:56:44 th-bastion01 sshd[5148]: pam_unix(sshd:session): session closed for user bjones
+Dec  3 22:36:46 th-bastion01 sshd[5111]: pam_unix(sshd:session): session closed for user bjones
+Dec  3 23:33:20 th-bastion01 sshd[5343]: Invalid user oracle from 198.51.100.23 port 35359
+Dec  3 23:33:21 th-bastion01 sshd[5343]: Failed password for invalid user oracle from 198.51.100.23 port 52509 ssh2
